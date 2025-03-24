@@ -1,1 +1,1 @@
-##2,10,16진법 (https://github.com/heesu26/2503/wiki/2,10,16%EC%A7%84%EB%B2%95-%EC%A0%95%EB%A6%AC)
+##[2,10,16진법] (https://github.com/heesu26/2503/wiki/2,10,16%EC%A7%84%EB%B2%95-%EC%A0%95%EB%A6%AC)
