@@ -6,3 +6,5 @@
 
 나라는 것을 증명하는 법 ID패스,카드,생체인식
 
+UI(user inteface):GUI(graplic),BMI,BCI
+
