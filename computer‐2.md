@@ -8,3 +8,6 @@
 
 UI(user inteface):GUI(graplic),BMI,BCI
 
+*<img width="716" height="453" alt="image" src="https://github.com/user-attachments/assets/79465986-0a40-416b-8beb-9107e8ec8a6a" />
+
+
